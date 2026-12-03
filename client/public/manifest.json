@@ -1,0 +1,15 @@
+{
+  "short_name": "AI/ML Hub",
+  "name": "AI/ML Hub — Interactive Artificial Intelligence & Machine Learning Platform",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "/ai",
+  "background_color": "#12141b",
+  "theme_color": "#00e676",
+  "display": "standalone"
+}
